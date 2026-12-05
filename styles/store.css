@@ -3,3 +3,77 @@
   border-top: 1px solid #3f3f3f;
   border-bottom: 1px solid #7a7a7a;
 }
+
+.shop-hero {
+  background-color: #292929;
+  color: #fff;
+}
+
+.shop-hero span {
+  color: var(--font-amber);
+  font-weight: 600;
+}
+
+.card-boeing {
+  box-shadow: 0 -8px 0px var(--font-boeing);
+}
+.card-airbus {
+  box-shadow: 0 -8px 0px var(--font-airbus);
+}
+.card-universal {
+  box-shadow: 0 -8px 0px var(--font-universal);
+}
+
+.card-boeing .badge-boeing {
+  background-color: var(--font-boeing);
+}
+.card-airbus .badge-airbus {
+  background-color: var(--font-airbus);
+}
+.card-universal .badge-universal {
+  background-color: var(--font-universal);
+}
+
+.card .cart-btn-boeing,
+.card .cart-btn-airbus,
+.card .cart-btn-universal {
+  border-radius: 10px;
+  background-color: transparent;
+  padding: 10px;
+  color: #fff;
+  width: 50%;
+  font-size: 0.9em;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.card .cart-btn-boeing {
+  border: 2px solid var(--font-boeing);
+}
+.card .cart-btn-airbus {
+  border: 2px solid var(--font-airbus);
+}
+.card .cart-btn-universal {
+  border: 2px solid var(--font-universal);
+}
+
+.card .cart-btn-boeing:hover {
+  background-color: var(--font-boeing);
+}
+.card .cart-btn-airbus:hover {
+  background-color: var(--font-airbus);
+}
+.card .cart-btn-universal:hover {
+  background-color: var(--font-universal);
+}
+
+.card .card-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.card .card-price {
+  font-size: 1.2em;
+  font-weight: 600;
+}

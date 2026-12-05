@@ -1,0 +1,74 @@
+[
+  {
+    "id": "bgs-737-mcp",
+    "ecosystem": "boeing",
+    "title": "BGS-737 MCP Pro Autopilot",
+    "image": "images/shop/767yoke.jpg",
+    "alt": "Boeing 737 MCP Pro Autopilot",
+    "description": "1:1 scale Boeing 737 Mode Control Panel with dual-zone amber backlighting, magnetic A/T disengage switch, and machined aluminum knobs.",
+    "price": 34900
+  },
+  {
+    "id": "bgs-737-tq",
+    "ecosystem": "boeing",
+    "title": "Dual Engine Throttle Quadrant",
+    "image": "images/shop/767yoke.jpg",
+    "alt": "Boeing Dual Engine Throttle Quadrant",
+    "description": "Heavy-duty twin-engine throttle quadrant featuring mechanical reverse thrust levers, speedbrake detents, and trim wheels.",
+    "price": 48500
+  },
+  {
+    "id": "bgs-737-efis",
+    "ecosystem": "boeing",
+    "title": "BGS-737 EFIS Control Panel",
+    "image": "images/shop/767yoke.jpg",
+    "alt": "Boeing 737 EFIS Control Panel",
+    "description": "Precision Electronic Flight Instrument System selector with dual-concentric BARO/MINS rotary encoders and tactile VOR/ADF toggle switches.",
+    "price": 19900
+  },
+  {
+    "id": "bgs-737-yoke",
+    "ecosystem": "boeing",
+    "title": "BGS-737 Cast Aluminum Yoke",
+    "image": "images/shop/767yoke.jpg",
+    "alt": "Boeing 737 Cast Aluminum Yoke",
+    "description": "Full-scale replica control column with dual-axis Hall-effect sensors, integrated trim rocker, AP disconnect button, and metal desk clamp.",
+    "price": 54900
+  },
+  {
+    "id": "bgs-a320-fcu",
+    "ecosystem": "airbus",
+    "title": "BGS-A320 FCU Control Unit",
+    "image": "images/shop/767yoke.jpg",
+    "alt": "Airbus A320 FCU Control Unit",
+    "description": "Authentic Airbus Flight Control Unit with tactile push-pull rotary encoders for Managed/Selected modes and crisp LCD readouts.",
+    "price": 32900
+  },
+  {
+    "id": "bgs-a320-ovhd",
+    "ecosystem": "airbus",
+    "title": "A320 APU & Ext Power Overhead",
+    "image": "images/shop/767yoke.jpg",
+    "alt": "Airbus A320 APU & Ext Power Overhead",
+    "description": "Compact overhead electrical and APU control module with genuine Korry-style illuminated annunciator pushbuttons.",
+    "price": 27900
+  },
+  {
+    "id": "bgs-a320-sidestick",
+    "ecosystem": "airbus",
+    "title": "A320 Hall-Effect Sidestick Pro",
+    "image": "images/shop/767yoke.jpg",
+    "alt": "Airbus A320 Hall-Effect Sidestick Pro",
+    "description": "Ergonomic Airbus flight stick with progressive cam centering, red priority takeover pushbutton, and swappable captain/first officer grip.",
+    "price": 29500
+  },
+  {
+    "id": "bgs-flight-hub",
+    "ecosystem": "universal",
+    "title": "BGS Flight Deck USB-C Hub",
+    "image": "images/shop/767yoke.jpg",
+    "alt": "BGS Flight Deck USB-C Hub",
+    "description": "6-port powered CNC aluminum avionics hub that routes all your Boeing and Airbus modules into a single high-speed USB-C cable.",
+    "price": 14900
+  }
+]
